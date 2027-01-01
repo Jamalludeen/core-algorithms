@@ -1,3 +1,11 @@
+"""
+Problem Description: Remove duplicate values from a sorted array in place.
+                    Return the number of unique values, and keep these values
+                    at the beginning of the array.
+Date Implemented: January 1, 2027
+Difficulty Level: Easy
+"""
+
 # Define a solution class that groups LeetCode problem methods.
 class Solution(object):
     # Remove duplicate values while modifying nums in place.
